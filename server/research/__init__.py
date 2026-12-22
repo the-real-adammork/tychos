@@ -1,1 +1,1 @@
-"""Tychos autoresearch — agent-driven parameter tuning loop."""
+"""Research system: DB-driven, API-first. See docs/specs/."""
